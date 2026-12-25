@@ -1,0 +1,92 @@
+/* Website von Sudokublick. Die App hat ihr eigenes Stylesheet unter app/style.css */
+:root{color-scheme:light dark;--grund:#fff;--grau:#f2f2f0;--karte:#fff;--text:#1a1a1c;--leise:#5c5c61;--linie:#dcdcde;--fein:#d6d6da;--dick:#48484a;--blau:#007aff;--link:#0066d6;--band:#0071eb;--kachel:#d5dae3}
+@media (prefers-color-scheme:dark){:root{--grund:#000;--grau:#141416;--karte:#1c1c1e;--text:#f5f5f7;--leise:#a1a1a8;--linie:#2f2f32;--fein:#3a3a3c;--dick:#8e8e93;--blau:#0a84ff;--link:#4aa3ff;--band:#0a5fc4;--kachel:#48484a}}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{background:var(--grund);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--blau);outline-offset:3px;border-radius:6px}
+img{display:block;width:100%;height:auto}
+ul,ol{list-style:none;padding:0}
+.breit{max-width:1184px;margin:auto;padding:0 24px}
+h1,h2{line-height:1.08;letter-spacing:-.022em;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(40px,5.4vw,64px)}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:22px;line-height:1.25;letter-spacing:-.01em}
+.gross{font-size:19px;color:var(--leise);max-width:34em;margin-top:16px;text-wrap:pretty}
+section{padding:clamp(64px,8vw,104px) 0}
+.grau{background:var(--grau)}
+.logo{fill:var(--kachel);width:26px;height:26px;flex:none}.logo .m{fill:var(--blau)}
+
+nav{position:sticky;top:0;z-index:5;background:var(--grund);border-bottom:1px solid var(--linie)}
+nav .breit{display:flex;justify-content:space-between;align-items:center;min-height:62px}
+nav .breit>div{display:flex;align-items:center;gap:22px}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--leise);text-decoration:none;font-size:16px}
+nav a:hover{color:var(--text)}
+nav .name{gap:10px;color:var(--text);font-size:19px;font-weight:700}
+nav .spielen{color:var(--link);font-weight:600}
+@media (max-width:760px){nav .neben{display:none}}
+
+.held{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:48px;padding-top:clamp(40px,6vw,76px);padding-bottom:clamp(56px,7vw,88px)}
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;background:var(--band);color:#fff;font-weight:600;text-decoration:none}
+.knopf:hover{filter:brightness(1.08)}
+.knopf.hell{background:var(--grau);color:var(--text);box-shadow:inset 0 0 0 1px var(--linie)}
+.punkte{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:26px;font-size:15px;color:var(--leise)}
+.punkte li::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:2.5px;background:var(--blau)}
+.telefon{position:relative;width:min(100%,318px);margin:auto;border:10px solid #1c1c1e;border-radius:54px;overflow:hidden;background:#1c1c1e;box-shadow:0 30px 70px rgba(0,0,0,.18)}
+.telefon::after{content:"";position:absolute;top:11px;left:50%;width:27%;height:22px;margin-left:-13.5%;border-radius:12px;background:#1c1c1e}
+.telefon img{border-radius:44px}
+@media (prefers-color-scheme:dark){.telefon{border-color:#3a3a3c;box-shadow:none}.telefon::after{background:#3a3a3c}}
+
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center;margin-top:52px}
+.paar.um>:first-child{order:2}
+.paar+.paar{margin-top:clamp(56px,7vw,88px)}
+.paar p{color:var(--leise);margin:10px 0 18px}
+.paar h3{font-size:27px}
+.ausschnitt{max-width:480px;width:100%;margin:auto}
+.ausschnitt img{border-radius:12px}
+.telefon.klein{width:min(100%,270px);border-width:9px;border-radius:46px}.telefon.klein img{border-radius:37px}.telefon.klein::after{height:18px;top:9px}
+.haken li{position:relative;padding:5px 0 5px 32px}
+.haken li::before{content:"";position:absolute;left:5px;top:11px;width:7px;height:12px;border:solid var(--blau);border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
+
+.karten{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
+.karten h3{margin-top:18px}
+.karten p{font-size:16px;color:var(--leise)}
+.karten .vor{color:var(--text);font-size:15px;margin:2px 0 8px}
+.mini{display:block;width:100%;max-width:300px}
+.mini path,.mini rect{fill:none;stroke:var(--fein);stroke-width:.8}
+.mini .dick *{stroke:var(--dick);stroke-width:1.5}
+.mini text{font-size:13px;text-anchor:middle;fill:var(--text)}
+
+.blau{background:var(--band);color:#fff}
+.blau .gross{color:#fff}
+.blau ol{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:44px;counter-reset:s}
+.blau li{counter-increment:s}
+.blau li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;margin-bottom:16px;border-radius:9px;background:#fff;color:#0066d6;font-weight:700;font-size:19px}
+.blau li p{margin-top:6px}
+
+.zwei{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,6vw,88px)}
+.zwei p+p{margin-top:14px}
+details{border-bottom:1px solid var(--linie)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:58px;padding:12px 0;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--link);font-size:24px;font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--leise);padding:0 32px 20px 0}
+#quellcode{padding-bottom:0}
+.schluss{text-align:center}
+.schluss .logo{width:72px;height:72px;margin-bottom:22px}
+.schluss .knopf{margin-top:26px}
+footer{border-top:1px solid var(--linie);font-size:15px;color:var(--leise)}
+footer .breit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-top:24px;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+
+@media (max-width:900px){.karten{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+  .held,.paar,.zwei,.blau ol{grid-template-columns:1fr}
+  .paar.um>:first-child{order:0}
+  .blau ol{gap:28px}
+  .blau li{display:grid;grid-template-columns:54px 1fr}.blau li::before{grid-row:1/3;margin:0}
+}
+@media (max-width:420px){.karten{gap:26px 18px}.karten p{font-size:15px}.knoepfe .knopf{width:100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

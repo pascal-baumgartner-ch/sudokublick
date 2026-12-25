@@ -1,5 +1,7 @@
 # Sudokublick
 
+**[sudokublick.ch](https://sudokublick.ch)** · [Direkt spielen](https://sudokublick.ch/app/)
+
 Schlichtes Sudoku fürs iPhone. Ohne Werbung, ohne Konto, ohne Tracking.
 
 Sudokublick ist eine Web-App: in Safari öffnen, auf den Home-Bildschirm legen, fertig. Nach dem ersten Start läuft sie auch ohne Internet.

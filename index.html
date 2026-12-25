@@ -3,10 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sudokublick</title>
-<!-- Platzhalter, bis die Website steht: leitet direkt zur App weiter -->
-<meta http-equiv="refresh" content="0; url=app/">
+<title>Sudokublick – Sudoku fürs iPhone, ohne Werbung</title>
+<meta name="description" content="Schlichtes Sudoku fürs iPhone: 2000 Rätsel in vier Stufen, ohne Werbung, ohne Konto, auch offline. Kostenlos und Open Source.">
+<meta name="author" content="Pascal Baumgartner">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
+<link rel="canonical" href="https://sudokublick.ch/">
 <link rel="icon" href="app/icon-192.png">
+<link rel="apple-touch-icon" href="app/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_CH">
+<meta property="og:title" content="Sudokublick – Sudoku fürs iPhone, ohne Werbung">
+<meta property="og:description" content="2000 Rätsel in vier Stufen. Ohne Werbung, ohne Konto, auch offline.">
+<meta property="og:url" content="https://sudokublick.ch/">
+<meta property="og:image" content="https://sudokublick.ch/bilder/vorschau.png">
+<link rel="stylesheet" href="website.css">
 </head>
-<body><p><a href="app/">Sudokublick öffnen</a></p></body>
+<body id="top">
+
+<nav><div class="breit">
+  <a class="name" href="#top"><svg class="logo" viewBox="0 0 96 96" aria-hidden="true"><rect x="0" y="0" width="28" height="28" rx="7"/><rect x="34" y="0" width="28" height="28" rx="7"/><rect x="68" y="0" width="28" height="28" rx="7"/><rect x="0" y="34" width="28" height="28" rx="7"/><rect x="34" y="34" width="28" height="28" rx="7" class="m"/><rect x="68" y="34" width="28" height="28" rx="7"/><rect x="0" y="68" width="28" height="28" rx="7"/><rect x="34" y="68" width="28" height="28" rx="7"/><rect x="68" y="68" width="28" height="28" rx="7"/></svg>Sudokublick</a>
+  <div><a class="neben" href="#funktionen">Funktionen</a><a class="neben" href="#stufen">Stufen</a><a class="neben" href="#installation">Installation</a><a class="neben" href="#fragen">Fragen</a><a class="spielen" href="app/">Spielen</a></div>
+</div></nav>
+
+<main>
+<header class="breit held">
+  <div>
+    <h1>Sudoku fürs iPhone.<br>Ohne Werbung.</h1>
+    <p class="gross">Sudokublick ist ein schlichtes Sudoku mit vier Schwierigkeitsgraden. Kein Konto, keine Unterbrechungen, auch offline.</p>
+    <div class="knoepfe"><a class="knopf" href="app/">Jetzt spielen</a><a class="knopf hell" href="#installation">Auf dem iPhone installieren</a></div>
+    <ul class="punkte"><li>2000 Sudokus</li><li>Kostenlos</li><li>iPhone ab iOS 16.4</li><li>Open Source</li></ul>
+  </div>
+  <div class="telefon"><picture><source srcset="bilder/spiel-dunkel.webp" media="(prefers-color-scheme:dark)"><img src="bilder/spiel-hell.webp" width="640" height="1387" alt="Angefangenes Sudoku der Stufe Mittel in Sudokublick"></picture></div>
+</header>
+
+<section class="grau" id="funktionen"><div class="breit">
+  <h2>Alles, was du zum Lösen brauchst</h2>
+  <div class="paar">
+    <div class="ausschnitt"><picture><source srcset="bilder/notizen-dunkel.webp" media="(prefers-color-scheme:dark)"><img src="bilder/notizen-hell.webp" width="746" height="746" alt="Sudoku mit Notizen, hervorgehobenen gleichen Zahlen und einer falschen Zahl in Rot" loading="lazy"></picture></div>
+    <div>
+      <h3>Das Brett denkt mit</h3>
+      <p>Tippst du auf eine Zahl, leuchten alle gleichen auf. Falsche Zahlen werden sofort rot, und du spielst einfach weiter.</p>
+      <ul class="haken"><li>Notizen von Hand setzen oder alle auf einmal ausfüllen</li><li>Notizen verschwinden von selbst, sobald eine Zahl gesetzt ist</li><li>Notizen ausblenden, wenn du freie Sicht willst</li><li>Jeden Schritt rückgängig machen</li></ul>
+    </div>
+  </div>
+  <div class="paar um">
+    <div class="telefon klein"><picture><source srcset="bilder/start-dunkel.webp" media="(prefers-color-scheme:dark)"><img src="bilder/start-hell.webp" width="640" height="1387" alt="Startseite von Sudokublick mit den vier Stufen und zwei angefangenen Sudokus" loading="lazy"></picture></div>
+    <div>
+      <h3>Weiterspielen, wo du aufgehört hast</h3>
+      <p>Pro Stufe bleibt ein Sudoku offen. Schliesst du die App, ist alles gespeichert und die Zeit steht still.</p>
+      <ul class="haken"><li>Bestzeit und Durchschnitt pro Stufe</li><li>Zeit ausblenden, wenn sie dich stresst</li><li>Hell, dunkel oder automatisch wie dein iPhone</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="stufen"><div class="breit">
+  <h2>Vier Stufen, alle ohne Raten</h2>
+  <p class="gross">Wie schwer ein Sudoku ist, bestimmt die Lösungstechnik, die du brauchst. Pro Stufe gibt es 500 Rätsel, jedes mit genau einer Lösung.</p>
+  <div class="karten"><article><svg class="mini" viewBox="-1 -1 182 182" role="img" aria-label="Beispiel mit 37 vorgegebenen Zahlen"><g class="fein"><path d="M20 0V180M0 20H180"/><path d="M40 0V180M0 40H180"/><path d="M80 0V180M0 80H180"/><path d="M100 0V180M0 100H180"/><path d="M140 0V180M0 140H180"/><path d="M160 0V180M0 160H180"/></g><g class="dick"><path d="M60 0V180M0 60H180"/><path d="M120 0V180M0 120H180"/><rect width="180" height="180" rx="7"/></g><text x="10" y="15">8</text><text x="30" y="15">9</text><text x="70" y="15">3</text><text x="90" y="15">4</text><text x="130" y="15">6</text><text x="150" y="15">1</text><text x="50" y="35">7</text><text x="90" y="35">6</text><text x="130" y="35">4</text><text x="150" y="35">9</text><text x="170" y="35">2</text><text x="10" y="55">6</text><text x="90" y="55">7</text><text x="110" y="55">2</text><text x="130" y="55">5</text><text x="10" y="75">1</text><text x="10" y="95">4</text><text x="30" y="95">2</text><text x="90" y="95">1</text><text x="150" y="95">8</text><text x="170" y="95">9</text><text x="170" y="115">5</text><text x="50" y="135">4</text><text x="70" y="135">7</text><text x="90" y="135">9</text><text x="170" y="135">3</text><text x="10" y="155">7</text><text x="30" y="155">6</text><text x="50" y="155">8</text><text x="90" y="155">2</text><text x="130" y="155">9</text><text x="30" y="175">3</text><text x="50" y="175">9</text><text x="90" y="175">5</text><text x="110" y="175">1</text><text x="150" y="175">6</text><text x="170" y="175">4</text></svg><h3>Leicht</h3><p class="vor">36 bis 40 Zahlen vorgegeben</p><p>Du findest immer einen Block, in dem eine Zahl nur an einer Stelle passt. Gut zum Einsteigen und Abschalten.</p></article><article><svg class="mini" viewBox="-1 -1 182 182" role="img" aria-label="Beispiel mit 33 vorgegebenen Zahlen"><g class="fein"><path d="M20 0V180M0 20H180"/><path d="M40 0V180M0 40H180"/><path d="M80 0V180M0 80H180"/><path d="M100 0V180M0 100H180"/><path d="M140 0V180M0 140H180"/><path d="M160 0V180M0 160H180"/></g><g class="dick"><path d="M60 0V180M0 60H180"/><path d="M120 0V180M0 120H180"/><rect width="180" height="180" rx="7"/></g><text x="70" y="15">4</text><text x="90" y="15">3</text><text x="110" y="15">8</text><text x="150" y="15">5</text><text x="170" y="15">1</text><text x="50" y="35">4</text><text x="130" y="35">8</text><text x="150" y="35">9</text><text x="50" y="55">8</text><text x="70" y="55">1</text><text x="90" y="55">2</text><text x="130" y="55">6</text><text x="30" y="75">1</text><text x="50" y="75">6</text><text x="90" y="75">4</text><text x="170" y="75">2</text><text x="90" y="95">7</text><text x="10" y="115">9</text><text x="90" y="115">8</text><text x="130" y="115">4</text><text x="150" y="115">1</text><text x="50" y="135">1</text><text x="90" y="135">9</text><text x="110" y="135">5</text><text x="130" y="135">7</text><text x="30" y="155">6</text><text x="50" y="155">9</text><text x="130" y="155">5</text><text x="10" y="175">2</text><text x="30" y="175">3</text><text x="70" y="175">7</text><text x="90" y="175">6</text><text x="110" y="175">4</text></svg><h3>Mittel</h3><p class="vor">29 bis 33 Zahlen vorgegeben</p><p>Jetzt zählen auch Zeilen, Spalten und Felder, in die nur noch eine Zahl passt.</p></article><article><svg class="mini" viewBox="-1 -1 182 182" role="img" aria-label="Beispiel mit 28 vorgegebenen Zahlen"><g class="fein"><path d="M20 0V180M0 20H180"/><path d="M40 0V180M0 40H180"/><path d="M80 0V180M0 80H180"/><path d="M100 0V180M0 100H180"/><path d="M140 0V180M0 140H180"/><path d="M160 0V180M0 160H180"/></g><g class="dick"><path d="M60 0V180M0 60H180"/><path d="M120 0V180M0 120H180"/><rect width="180" height="180" rx="7"/></g><text x="50" y="15">1</text><text x="90" y="15">7</text><text x="110" y="15">9</text><text x="150" y="15">3</text><text x="170" y="15">8</text><text x="30" y="35">8</text><text x="70" y="35">5</text><text x="170" y="35">7</text><text x="130" y="55">2</text><text x="150" y="55">4</text><text x="30" y="75">3</text><text x="70" y="75">6</text><text x="170" y="75">4</text><text x="50" y="95">5</text><text x="130" y="95">7</text><text x="10" y="115">7</text><text x="110" y="115">8</text><text x="150" y="115">5</text><text x="30" y="135">5</text><text x="50" y="135">6</text><text x="10" y="155">9</text><text x="110" y="155">5</text><text x="150" y="155">7</text><text x="10" y="175">1</text><text x="30" y="175">7</text><text x="70" y="175">3</text><text x="90" y="175">6</text><text x="130" y="175">5</text></svg><h3>Schwer</h3><p class="vor">24 bis 29 Zahlen vorgegeben</p><p>Notizen helfen: Zahlenpaare und Dreiergruppen schliessen andere Möglichkeiten aus.</p></article><article><svg class="mini" viewBox="-1 -1 182 182" role="img" aria-label="Beispiel mit 28 vorgegebenen Zahlen"><g class="fein"><path d="M20 0V180M0 20H180"/><path d="M40 0V180M0 40H180"/><path d="M80 0V180M0 80H180"/><path d="M100 0V180M0 100H180"/><path d="M140 0V180M0 140H180"/><path d="M160 0V180M0 160H180"/></g><g class="dick"><path d="M60 0V180M0 60H180"/><path d="M120 0V180M0 120H180"/><rect width="180" height="180" rx="7"/></g><text x="10" y="15">7</text><text x="30" y="15">6</text><text x="170" y="15">3</text><text x="50" y="35">4</text><text x="150" y="35">1</text><text x="30" y="55">3</text><text x="110" y="55">5</text><text x="130" y="55">7</text><text x="150" y="55">4</text><text x="10" y="75">9</text><text x="70" y="75">5</text><text x="110" y="75">8</text><text x="130" y="75">2</text><text x="30" y="95">2</text><text x="150" y="95">8</text><text x="50" y="115">6</text><text x="70" y="115">4</text><text x="110" y="115">2</text><text x="170" y="115">5</text><text x="30" y="135">5</text><text x="50" y="135">2</text><text x="70" y="135">7</text><text x="150" y="135">9</text><text x="30" y="155">8</text><text x="130" y="155">4</text><text x="10" y="175">4</text><text x="150" y="175">6</text><text x="170" y="175">7</text></svg><h3>Experte</h3><p class="vor">22 bis 29 Zahlen vorgegeben</p><p>Du brauchst Muster über das ganze Brett, zum Beispiel den X‑Wing.</p></article></div>
+</div></section>
+
+<section class="blau" id="installation"><div class="breit">
+  <h2>In drei Schritten auf dem iPhone</h2>
+  <p class="gross">Du brauchst keinen App Store. Sudokublick ist eine Web-App und bekommt trotzdem ein eigenes Symbol.</p>
+  <ol>
+    <li><h3>In Safari öffnen</h3><p>Öffne auf dem iPhone <strong>sudokublick.ch/app</strong> oder tippe hier auf «Jetzt spielen».</p></li>
+    <li><h3>Zum Home-Bildschirm</h3><p>Tippe auf <strong>Teilen</strong> (Quadrat mit Pfeil) und wähle <strong>Zum Home-Bildschirm</strong>.</p></li>
+    <li><h3>Einmal online starten</h3><p>Danach läuft Sudokublick auch ohne Verbindung.</p></li>
+  </ol>
+</div></section>
+
+<section id="datenschutz"><div class="breit zwei">
+  <h2>Deine Sudokus gehen niemanden etwas an</h2>
+  <div>
+    <p>Spielstände, Zeiten und Einstellungen liegen nur auf deinem Gerät. Es gibt keine Werbung, kein Konto, keine Cookies und kein Tracking.</p>
+    <p>Website und App liegen bei GitHub Pages. Beim Laden sieht GitHub wie jeder Webhoster technische Daten, zum Beispiel deine IP-Adresse.</p>
+  </div>
+</div></section>
+
+<section class="grau" id="fragen"><div class="breit zwei">
+  <h2>Fragen und Antworten</h2>
+  <div><details open><summary>Kostet Sudokublick etwas?</summary><p>Nein. Es gibt keine Werbung, kein Abo, keine In-App-Käufe und keine Anmeldung.</p></details><details><summary>Braucht Sudokublick Internet?</summary><p>Nur beim ersten Start. Danach spielst du auch im Flugmodus.</p></details><details><summary>Warum ist es nicht im App Store?</summary><p>Sudokublick ist eine Web-App. Du legst sie direkt aus Safari auf den Home-Bildschirm und startest sie wie jede andere App.</p></details><details><summary>Läuft es auch auf Android oder am Computer?</summary><p>Ja, in einem aktuellen Browser. Am Computer gibst du die Zahlen auch mit der Tastatur ein. Gestaltet ist die App aber fürs iPhone.</p></details><details><summary>Muss ich bei schweren Sudokus raten?</summary><p>Nein. Jedes Sudoku hat genau eine Lösung und lässt sich in allen vier Stufen mit Logik lösen.</p></details><details><summary>Bleiben meine Spielstände erhalten?</summary><p>Ja, sie werden automatisch auf deinem Gerät gespeichert. Löschst du die App vom Home-Bildschirm oder die Website-Daten in Safari, sind sie weg. Auf andere Geräte werden sie nicht übertragen.</p></details></div>
+</div></section>
+
+<section id="quellcode"><div class="breit zwei">
+  <h2>Open Source</h2>
+  <div>
+    <p>Sudokublick ist entstanden, weil mich die Werbung in der bisherigen Sudoku-App genervt hat. Der ganze Code ist offen, kommt ohne fremde Bibliotheken aus und steht unter der Lizenz AGPL-3.0.</p>
+    <p><a href="https://github.com/pascal-baumgartner-ch/sudokublick">Quellcode auf GitHub</a></p>
+  </div>
+</div></section>
+
+<section class="schluss"><div class="breit">
+  <svg class="logo" viewBox="0 0 96 96" aria-hidden="true"><rect x="0" y="0" width="28" height="28" rx="7"/><rect x="34" y="0" width="28" height="28" rx="7"/><rect x="68" y="0" width="28" height="28" rx="7"/><rect x="0" y="34" width="28" height="28" rx="7"/><rect x="34" y="34" width="28" height="28" rx="7" class="m"/><rect x="68" y="34" width="28" height="28" rx="7"/><rect x="0" y="68" width="28" height="28" rx="7"/><rect x="34" y="68" width="28" height="28" rx="7"/><rect x="68" y="68" width="28" height="28" rx="7"/></svg>
+  <h2>Lust auf ein Sudoku?</h2>
+  <a class="knopf" href="app/">Jetzt spielen</a>
+</div></section>
+</main>
+
+<footer><div class="breit"><span>Sudokublick – ein Projekt von Pascal Baumgartner</span><span><a href="https://scanblick.ch">Scanblick</a> · <a href="https://github.com/pascal-baumgartner-ch/sudokublick">GitHub</a></span></div></footer>
+</body>
 </html>
